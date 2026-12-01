@@ -11,15 +11,15 @@
     <flux:sidebar sticky collapsible class="border-e border-zinc-200 bg-zinc-50">
         <flux:sidebar.header>
             <flux:sidebar.brand :href="route('dashboard')" :logo="asset('images/lms-logo-colored.svg')"
-                name="Calauan LMS" class="text-lg font-bold text-zinc-900" />
+                name="ARAL LMS" class="text-lg font-bold text-zinc-900" />
             <flux:sidebar.collapse
                 class="in-data-flux-sidebar-on-desktop:not-in-data-flux-sidebar-collapsed-desktop:-mr-2" />
         </flux:sidebar.header>
 
         <flux:sidebar.nav>
-            <flux:sidebar.item icon="home" :href="route('dashboard')" :current="request()->routeIs('dashboard')"
+            <flux:sidebar.item icon="book-open" :href="route('dashboard')" :current="request()->routeIs('dashboard')"
                 wire:navigate>
-                {{ __('Dashboard') }}
+                {{ __('Subjects') }}
             </flux:sidebar.item>
             @php
                 $subjects = $subjectService->getStudentSubjects(auth()->user()->id);
@@ -61,7 +61,7 @@
                         @endif
                     @endforeach
                 </flux:sidebar.group>
-                <flux:sidebar.group expandable :expanded="request()->is('subjects/*')" icon="book-open"
+                {{-- <flux:sidebar.group expandable :expanded="request()->is('subjects/*')" icon="book-open"
                     heading="Subjects" class="grid">
                     @foreach ($subjects as $subject)
                         <flux:sidebar.item :href="route('subject.page', ['subjectId' => $subject->id])"
@@ -70,7 +70,7 @@
                             {{ __($subject->name) }}
                         </flux:sidebar.item>
                     @endforeach
-                </flux:sidebar.group>
+                </flux:sidebar.group> --}}
             @endif
             <flux:sidebar.group expandable expanded icon="exclamation-circle" heading="To Do:" class="grid">
                 @if (auth()->user()->assigned_instructor_id != null)

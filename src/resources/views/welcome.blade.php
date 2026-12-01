@@ -213,7 +213,7 @@
 
         <h1 class="mb-6 text-4xl sm:text-5xl md:text-6xl font-bold
                    text-[var(--color-accent-content)]">
-            Calauan LMS
+            ARAL LMS
         </h1>
 
         <p class="max-w-2xl text-base sm:text-lg md:text-2xl
@@ -427,7 +427,7 @@
             <!-- Name -->
             <div>
                 <h3 class="text-2xl font-bold mb-4">
-                    Calauan LMS
+                    ARAL LMS
                 </h3>
 
                 <p class="text-sm text-justify leading-relaxed">
@@ -521,7 +521,7 @@
 
         <!-- Bottom -->
         <div class="text-center text-xs sm:text-sm">
-            © 2026 Calauan LMS. All rights reserved.
+            © 2026 ARAL LMS. All rights reserved.
         </div>
 
     </footer>

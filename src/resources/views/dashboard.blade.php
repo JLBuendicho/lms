@@ -30,7 +30,7 @@
     ];
 @endphp
 
-<x-layouts::app :title="__('Dashboard')">
+<x-layouts::app :title="__('Subjects')">
     <div class="flex h-screen w-full flex-1 flex-col gap-4 rounded-xl p-8 overflow-y-auto">
         <flux:card class="bg-zinc-100 shadow-sm">
             <flux:heading size="xl" class="text-5xl">
